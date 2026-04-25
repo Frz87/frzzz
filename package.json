@@ -1,0 +1,19 @@
+{
+  "name": "solana-developer-starter",
+  "version": "1.0.0",
+  "description": "A simple starter project for Solana development.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "solana",
+    "blockchain",
+    "web3"
+  ],
+  "author": "Manus AI",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.91.0"
+  }
+}
